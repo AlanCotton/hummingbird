@@ -1,5 +1,5 @@
 (function () {
-  var yr = document.getElementById('yr');
+  var yr = document.getElementById('yr') || document.getElementById('year');
   if (yr) yr.textContent = new Date().getFullYear();
 
   // Hero video: keep it muted and playing, but respect reduced-motion settings
